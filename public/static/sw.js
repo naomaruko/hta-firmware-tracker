@@ -8,7 +8,7 @@
 // CACHE_VERSION is replaced with a fresh value on every static-site deploy
 // (see scripts/build_static.py) so a new deploy's assets can't get stuck
 // behind an old cache indefinitely.
-const CACHE_VERSION = "hta-firmware-20261205210448";
+const CACHE_VERSION = "hta-firmware-20261206210520";
 
 const APP_SHELL = [
   "/",
