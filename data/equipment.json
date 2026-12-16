@@ -12,7 +12,7 @@
     "release_date": "Jan 2026",
     "platforms": null,
     "status": "ok",
-    "last_checked_at": "2026-12-16T06:17:29.548311",
+    "last_checked_at": "2026-12-16T21:31:36.218489",
     "last_changed_at": null,
     "last_error": null
   },
@@ -29,7 +29,7 @@
     "release_date": "Jan 2026",
     "platforms": null,
     "status": "ok",
-    "last_checked_at": "2026-12-16T06:17:29.548337",
+    "last_checked_at": "2026-12-16T21:31:36.218507",
     "last_changed_at": null,
     "last_error": null
   },
@@ -46,7 +46,7 @@
     "release_date": "Jan 2026",
     "platforms": null,
     "status": "ok",
-    "last_checked_at": "2026-12-16T06:17:29.548279",
+    "last_checked_at": "2026-12-16T21:31:36.218466",
     "last_changed_at": null,
     "last_error": null
   },
@@ -63,7 +63,7 @@
     "release_date": "Jan 2026",
     "platforms": null,
     "status": "ok",
-    "last_checked_at": "2026-12-16T06:17:29.548152",
+    "last_checked_at": "2026-12-16T21:31:36.218390",
     "last_changed_at": null,
     "last_error": null
   },
@@ -105,7 +105,7 @@
       }
     ],
     "status": "ok",
-    "last_checked_at": "2026-12-16T06:18:06.768860",
+    "last_checked_at": "2026-12-16T21:32:12.197126",
     "last_changed_at": null,
     "last_error": null
   },
@@ -122,7 +122,7 @@
     "release_date": "Feb 16, 2024",
     "platforms": null,
     "status": "ok",
-    "last_checked_at": "2026-12-16T06:17:17.868655",
+    "last_checked_at": "2026-12-16T21:29:45.408439",
     "last_changed_at": null,
     "last_error": null
   },
@@ -139,7 +139,7 @@
     "release_date": "Aug 14, 2025",
     "platforms": null,
     "status": "ok",
-    "last_checked_at": "2026-12-16T06:17:17.868635",
+    "last_checked_at": "2026-12-16T21:29:45.408424",
     "last_changed_at": null,
     "last_error": null
   },
@@ -156,7 +156,7 @@
     "release_date": "Oct 26, 2026",
     "platforms": null,
     "status": "ok",
-    "last_checked_at": "2026-12-16T06:17:17.868609",
+    "last_checked_at": "2026-12-16T21:29:45.408403",
     "last_changed_at": "2026-10-26T18:59:15.052920",
     "last_error": null
   },
@@ -173,7 +173,7 @@
     "release_date": "Oct 2026",
     "platforms": null,
     "status": "ok",
-    "last_checked_at": "2026-12-16T06:17:17.868539",
+    "last_checked_at": "2026-12-16T21:29:45.408352",
     "last_changed_at": "2026-11-03T13:25:39.535308",
     "last_error": null
   },
@@ -190,7 +190,7 @@
     "release_date": "Oct 2026",
     "platforms": null,
     "status": "ok",
-    "last_checked_at": "2026-12-16T06:17:17.868518",
+    "last_checked_at": "2026-12-16T21:29:45.408336",
     "last_changed_at": "2026-11-03T13:25:39.535262",
     "last_error": null
   },
@@ -207,7 +207,7 @@
     "release_date": "Oct 2026",
     "platforms": null,
     "status": "ok",
-    "last_checked_at": "2026-12-16T06:17:17.868561",
+    "last_checked_at": "2026-12-16T21:29:45.408368",
     "last_changed_at": null,
     "last_error": null
   },
@@ -224,7 +224,7 @@
     "release_date": "Jun 2026",
     "platforms": null,
     "status": "ok",
-    "last_checked_at": "2026-12-16T06:17:17.868495",
+    "last_checked_at": "2026-12-16T21:29:45.408319",
     "last_changed_at": null,
     "last_error": null
   },
@@ -241,7 +241,7 @@
     "release_date": "Jun 2026",
     "platforms": null,
     "status": "ok",
-    "last_checked_at": "2026-12-16T06:17:17.868470",
+    "last_checked_at": "2026-12-16T21:29:45.408301",
     "last_changed_at": null,
     "last_error": null
   },
@@ -258,7 +258,7 @@
     "release_date": "Jun 2026",
     "platforms": null,
     "status": "ok",
-    "last_checked_at": "2026-12-16T06:17:17.868436",
+    "last_checked_at": "2026-12-16T21:29:45.408277",
     "last_changed_at": null,
     "last_error": null
   },
@@ -275,7 +275,7 @@
     "release_date": "Jun 2026",
     "platforms": null,
     "status": "ok",
-    "last_checked_at": "2026-12-16T06:17:17.868295",
+    "last_checked_at": "2026-12-16T21:29:45.408184",
     "last_changed_at": null,
     "last_error": null
   },
@@ -292,7 +292,7 @@
     "release_date": "Jun 2026",
     "platforms": null,
     "status": "ok",
-    "last_checked_at": "2026-12-16T06:17:17.868583",
+    "last_checked_at": "2026-12-16T21:29:45.408385",
     "last_changed_at": null,
     "last_error": null
   },
@@ -304,13 +304,13 @@
     "checker_key": "shure:ad4q",
     "source_url": "https://www.shure.com/en-US/support/downloads/software-firmware-archive?q=AD4Q&size=n_10_n&sort-field=versionreleasedate&sort-direction=desc",
     "notes": null,
-    "current_version": "1.6.18",
-    "previous_version": "1.5.4",
-    "release_date": "Oct 06, 2026",
+    "current_version": "1.6.23",
+    "previous_version": "1.6.18",
+    "release_date": "Dec 16, 2026",
     "platforms": null,
-    "status": "ok",
-    "last_checked_at": "2026-12-16T06:17:54.685632",
-    "last_changed_at": "2026-10-07T13:13:02.399823",
+    "status": "update_detected",
+    "last_checked_at": "2026-12-16T21:32:00.349544",
+    "last_changed_at": "2026-12-16T21:32:00.349544",
     "last_error": null
   },
   {
@@ -321,13 +321,13 @@
     "checker_key": "shure:ad600",
     "source_url": "https://www.shure.com/en-US/support/downloads/software-firmware-archive?q=AD600&size=n_10_n&sort-field=versionreleasedate&sort-direction=desc",
     "notes": null,
-    "current_version": "1.3.4",
-    "previous_version": null,
-    "release_date": "Jul 23, 2026",
+    "current_version": "1.3.6",
+    "previous_version": "1.3.4",
+    "release_date": "Dec 16, 2026",
     "platforms": null,
-    "status": "ok",
-    "last_checked_at": "2026-12-16T06:17:54.685752",
-    "last_changed_at": null,
+    "status": "update_detected",
+    "last_checked_at": "2026-12-16T21:32:00.349753",
+    "last_changed_at": "2026-12-16T21:32:00.349753",
     "last_error": null
   },
   {
@@ -338,13 +338,13 @@
     "checker_key": "shure:ad610",
     "source_url": "https://www.shure.com/en-US/support/downloads/software-firmware-archive?q=AD610&size=n_10_n&sort-field=versionreleasedate&sort-direction=desc",
     "notes": "Confirmed via Shure Update Utility (1.5.4.0, Mar 27 2026).",
-    "current_version": "1.6.18",
-    "previous_version": "1.5.4",
-    "release_date": "Oct 06, 2026",
+    "current_version": "1.6.23",
+    "previous_version": "1.6.18",
+    "release_date": "Dec 16, 2026",
     "platforms": null,
-    "status": "ok",
-    "last_checked_at": "2026-12-16T06:17:54.685784",
-    "last_changed_at": "2026-10-07T13:13:02.399981",
+    "status": "update_detected",
+    "last_checked_at": "2026-12-16T21:32:00.349814",
+    "last_changed_at": "2026-12-16T21:32:00.349814",
     "last_error": null
   },
   {
@@ -360,7 +360,7 @@
     "release_date": "May 27, 2026",
     "platforms": null,
     "status": "ok",
-    "last_checked_at": "2026-12-16T06:17:54.685807",
+    "last_checked_at": "2026-12-16T21:32:00.349858",
     "last_changed_at": null,
     "last_error": null
   },
@@ -377,7 +377,7 @@
     "release_date": "May 15, 2026",
     "platforms": null,
     "status": "ok",
-    "last_checked_at": "2026-12-16T06:17:54.685829",
+    "last_checked_at": "2026-12-16T21:32:00.349880",
     "last_changed_at": null,
     "last_error": null
   },
@@ -394,7 +394,7 @@
     "release_date": "Oct 06, 2026",
     "platforms": null,
     "status": "ok",
-    "last_checked_at": "2026-12-16T06:17:54.685850",
+    "last_checked_at": "2026-12-16T21:32:00.349899",
     "last_changed_at": "2026-10-07T13:13:02.400071",
     "last_error": null
   },
@@ -411,7 +411,7 @@
     "release_date": "May 15, 2026",
     "platforms": null,
     "status": "ok",
-    "last_checked_at": "2026-12-16T06:17:54.685873",
+    "last_checked_at": "2026-12-16T21:32:00.349916",
     "last_changed_at": null,
     "last_error": null
   },
@@ -423,13 +423,13 @@
     "checker_key": "shure:sbc240",
     "source_url": "https://www.shure.com/en-US/support/downloads/software-firmware-archive?q=SBC240&size=n_10_n&sort-field=versionreleasedate&sort-direction=desc",
     "notes": "Shares a firmware page with SBC220 (\"SBC220/240 - 2-Bay Chargers\").",
-    "current_version": "1.6.18",
-    "previous_version": "1.5.4",
-    "release_date": "Oct 06, 2026",
+    "current_version": "1.6.23",
+    "previous_version": "1.6.18",
+    "release_date": "Dec 16, 2026",
     "platforms": null,
-    "status": "ok",
-    "last_checked_at": "2026-12-16T06:17:54.685894",
-    "last_changed_at": "2026-10-07T13:13:02.400113",
+    "status": "update_detected",
+    "last_checked_at": "2026-12-16T21:32:00.349936",
+    "last_changed_at": "2026-12-16T21:32:00.349936",
     "last_error": null
   },
   {
@@ -445,7 +445,7 @@
     "release_date": "May 15, 2026",
     "platforms": null,
     "status": "ok",
-    "last_checked_at": "2026-12-16T06:17:54.685920",
+    "last_checked_at": "2026-12-16T21:32:00.349978",
     "last_changed_at": null,
     "last_error": null
   },
@@ -462,7 +462,7 @@
     "release_date": "Apr 02, 2025",
     "platforms": null,
     "status": "ok",
-    "last_checked_at": "2026-12-16T06:17:54.685941",
+    "last_checked_at": "2026-12-16T21:32:00.350022",
     "last_changed_at": null,
     "last_error": null
   },
@@ -479,7 +479,7 @@
     "release_date": "Jul 2, 2026",
     "platforms": null,
     "status": "ok",
-    "last_checked_at": "2026-12-16T06:17:27.674541",
+    "last_checked_at": "2026-12-16T21:31:15.167660",
     "last_changed_at": null,
     "last_error": null
   },
@@ -496,7 +496,7 @@
     "release_date": "Apr 29, 2026",
     "platforms": null,
     "status": "ok",
-    "last_checked_at": "2026-12-16T06:17:27.674491",
+    "last_checked_at": "2026-12-16T21:31:15.167624",
     "last_changed_at": null,
     "last_error": null
   },
@@ -513,7 +513,7 @@
     "release_date": "Apr 29, 2026",
     "platforms": null,
     "status": "ok",
-    "last_checked_at": "2026-12-16T06:17:27.674457",
+    "last_checked_at": "2026-12-16T21:31:15.167600",
     "last_changed_at": null,
     "last_error": null
   },
@@ -530,7 +530,7 @@
     "release_date": "Apr 29, 2026",
     "platforms": null,
     "status": "ok",
-    "last_checked_at": "2026-12-16T06:17:27.674297",
+    "last_checked_at": "2026-12-16T21:31:15.167486",
     "last_changed_at": null,
     "last_error": null
   },
@@ -547,7 +547,7 @@
     "release_date": "Jul 2, 2026",
     "platforms": null,
     "status": "ok",
-    "last_checked_at": "2026-12-16T06:17:27.674516",
+    "last_checked_at": "2026-12-16T21:31:15.167643",
     "last_changed_at": null,
     "last_error": null
   },
@@ -564,7 +564,7 @@
     "release_date": "Dec 15, 2026",
     "platforms": null,
     "status": "update_detected",
-    "last_checked_at": "2026-12-16T06:17:26.934527",
+    "last_checked_at": "2026-12-16T21:31:14.716093",
     "last_changed_at": "2026-12-15T10:29:33.840089",
     "last_error": null
   },
@@ -581,7 +581,7 @@
     "release_date": "Sep 30, 2026",
     "platforms": null,
     "status": "ok",
-    "last_checked_at": "2026-12-16T06:17:26.934554",
+    "last_checked_at": "2026-12-16T21:31:14.716115",
     "last_changed_at": "2026-09-30T13:11:16.730944",
     "last_error": null
   },
@@ -598,7 +598,7 @@
     "release_date": "Sep 30, 2026",
     "platforms": null,
     "status": "ok",
-    "last_checked_at": "2026-12-16T06:17:26.934577",
+    "last_checked_at": "2026-12-16T21:31:14.716134",
     "last_changed_at": "2026-09-30T13:11:16.730972",
     "last_error": null
   },
@@ -615,7 +615,7 @@
     "release_date": "Sep 30, 2026",
     "platforms": null,
     "status": "ok",
-    "last_checked_at": "2026-12-16T06:17:26.934603",
+    "last_checked_at": "2026-12-16T21:31:14.716154",
     "last_changed_at": "2026-09-30T13:11:16.731000",
     "last_error": null
   },
@@ -632,7 +632,7 @@
     "release_date": "May 19, 2022",
     "platforms": null,
     "status": "ok",
-    "last_checked_at": "2026-12-16T06:17:26.934748",
+    "last_checked_at": "2026-12-16T21:31:14.716256",
     "last_changed_at": null,
     "last_error": null
   },
@@ -649,7 +649,7 @@
     "release_date": "Sep 30, 2026",
     "platforms": null,
     "status": "ok",
-    "last_checked_at": "2026-12-16T06:17:26.934649",
+    "last_checked_at": "2026-12-16T21:31:14.716189",
     "last_changed_at": "2026-09-30T13:11:16.731054",
     "last_error": null
   },
@@ -666,7 +666,7 @@
     "release_date": "Sep 30, 2026",
     "platforms": null,
     "status": "ok",
-    "last_checked_at": "2026-12-16T06:17:26.934625",
+    "last_checked_at": "2026-12-16T21:31:14.716171",
     "last_changed_at": "2026-09-30T13:11:16.731027",
     "last_error": null
   },
@@ -683,7 +683,7 @@
     "release_date": "Sep 16, 2026",
     "platforms": null,
     "status": "ok",
-    "last_checked_at": "2026-12-16T06:17:26.934703",
+    "last_checked_at": "2026-12-16T21:31:14.716222",
     "last_changed_at": null,
     "last_error": null
   },
@@ -700,7 +700,7 @@
     "release_date": "Sep 16, 2026",
     "platforms": null,
     "status": "ok",
-    "last_checked_at": "2026-12-16T06:17:26.934678",
+    "last_checked_at": "2026-12-16T21:31:14.716205",
     "last_changed_at": null,
     "last_error": null
   },
@@ -717,7 +717,7 @@
     "release_date": "Sep 30, 2026",
     "platforms": null,
     "status": "ok",
-    "last_checked_at": "2026-12-16T06:17:26.934311",
+    "last_checked_at": "2026-12-16T21:31:14.715898",
     "last_changed_at": "2026-09-30T13:11:16.730692",
     "last_error": null
   },
@@ -734,7 +734,7 @@
     "release_date": "Sep 30, 2026",
     "platforms": null,
     "status": "ok",
-    "last_checked_at": "2026-12-16T06:17:26.934501",
+    "last_checked_at": "2026-12-16T21:31:14.716071",
     "last_changed_at": "2026-09-30T13:11:16.730885",
     "last_error": null
   },
@@ -751,7 +751,7 @@
     "release_date": "Sep 30, 2026",
     "platforms": null,
     "status": "ok",
-    "last_checked_at": "2026-12-16T06:17:26.934466",
+    "last_checked_at": "2026-12-16T21:31:14.716043",
     "last_changed_at": "2026-09-30T13:11:16.730843",
     "last_error": null
   },
@@ -768,7 +768,7 @@
     "release_date": "Jan 17, 2024",
     "platforms": null,
     "status": "ok",
-    "last_checked_at": "2026-12-16T06:17:26.934727",
+    "last_checked_at": "2026-12-16T21:31:14.716240",
     "last_changed_at": null,
     "last_error": null
   },
@@ -785,7 +785,7 @@
     "release_date": "Oct 20, 2026",
     "platforms": null,
     "status": "ok",
-    "last_checked_at": "2026-12-16T06:18:01.500957",
+    "last_checked_at": "2026-12-16T21:32:06.847462",
     "last_changed_at": "2026-10-20T17:43:37.772330",
     "last_error": null
   },
@@ -802,7 +802,7 @@
     "release_date": "Oct 20, 2026",
     "platforms": null,
     "status": "ok",
-    "last_checked_at": "2026-12-16T06:18:01.501076",
+    "last_checked_at": "2026-12-16T21:32:06.847580",
     "last_changed_at": "2026-10-20T17:43:37.772462",
     "last_error": null
   },
@@ -819,7 +819,7 @@
     "release_date": "Oct 20, 2026",
     "platforms": null,
     "status": "ok",
-    "last_checked_at": "2026-12-16T06:18:01.501109",
+    "last_checked_at": "2026-12-16T21:32:06.847604",
     "last_changed_at": "2026-10-20T17:43:37.772505",
     "last_error": null
   },
@@ -836,7 +836,7 @@
     "release_date": "Aug 18, 2026",
     "platforms": null,
     "status": "ok",
-    "last_checked_at": "2026-12-16T06:18:01.501135",
+    "last_checked_at": "2026-12-16T21:32:06.847624",
     "last_changed_at": null,
     "last_error": null
   }
