@@ -535,6 +535,39 @@ sending something elsewhere means a new webhook and a new secret value. Member
 IDs belong to a workspace. Whether the secrets are working is checked by the
 manual `slack_test` run (see above), not by reading them.
 
+## Second copy on SiteGround (during the move off Vercel)
+
+The same built site can also be uploaded to
+`https://fw-tracker.hi-techaudiocontrol.com/`. Vercel is unaffected: it keeps
+deploying `public/` from git. The `upload` job in the daily workflow runs after
+the checks have been committed, and only while the repository **variable**
+`SITEGROUND_UPLOAD` is `on`.
+
+`scripts/upload_site.py` sends `public/` and `siteground/robots.txt` over FTPS.
+It never sends `.htaccess` or other dot files, deletes nothing, refuses a web
+folder that holds some other `index.html`, and afterwards checks that the public
+address serves the new files. `siteground/robots.txt` allows crawling on
+purpose, so that search engines can read the page's `noindex` tag.
+
+**SiteGround setup:** create the subdomain; install its SSL certificate and turn
+on HTTPS Enforce (the install banner and offline cache need HTTPS); turn caching
+off for the subdomain; create an FTP account limited to the subdomain's folder
+(its web folder is then `public_html`). No password protection.
+
+**GitHub secrets** (this repo): `SITE_FTPS_HOST` (the server name on the FTP
+certificate), `SITE_FTPS_USER`, `SITE_FTPS_PASSWORD`.
+
+**Running it by hand:** Actions -> "Daily firmware check" -> Run workflow ->
+tick `upload_only` (no checks, no commit, no update messages). Tick
+`upload_alert_test` to send a TEST failure alert.
+
+**If the upload fails** a fixed message with a link to the run goes to the
+private alerts channel only (`scripts/notify_upload_failed.sh`). It has no
+fallback to the main channel: without `SLACK_ALERTS_WEBHOOK_URL` the alert step
+fails instead. A failed upload doesn't affect Vercel or the checks.
+
+Tests: `python3 -m unittest discover -s tests`.
+
 **Versions always show with a leading "V".** Manufacturers write them both
 ways - DiGiCo and Yamaha publish "V22", Shure, d&b and SSL publish "1.6.18" -
 so `display_version` in `app/dashboard_data.py` (the `|ver` template filter,

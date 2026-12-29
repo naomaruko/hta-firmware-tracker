@@ -12,6 +12,14 @@ on:
         description: "Only send a test Slack message (skips the firmware checks and the commit)"
         type: boolean
         default: false
+      upload_only:
+        description: "Only upload the current site to SiteGround (skips the firmware checks and the commit)"
+        type: boolean
+        default: false
+      upload_alert_test:
+        description: "Only send a TEST \"upload failed\" alert to the private alerts channel"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -44,7 +52,7 @@ jobs:
         run: bash scripts/notify_run_failed.sh --test
 
   check:
-    if: ${{ !(github.event_name == 'workflow_dispatch' && inputs.slack_test) }}
+    if: ${{ !(github.event_name == 'workflow_dispatch' && (inputs.slack_test || inputs.upload_only || inputs.upload_alert_test)) }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -97,3 +105,44 @@ jobs:
           SLACK_ALERT_USER_ID: ${{ secrets.SLACK_ALERT_USER_ID }}
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: bash scripts/notify_run_failed.sh
+
+  # Copies the built site to SiteGround as well. A separate job that starts after
+  # "check" has committed and pushed, so a failure here can't affect the checks,
+  # the Vercel deployment or the other alerts. Off until the repository variable
+  # SITEGROUND_UPLOAD is "on"; upload_only runs it by hand regardless.
+  upload:
+    needs: check
+    if: ${{ always() && !cancelled() && (inputs.upload_only || (needs.check.result == 'success' && vars.SITEGROUND_UPLOAD == 'on')) }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}   # includes the commit "check" just pushed
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Upload tests (local fake FTPS server, manual runs only)
+        if: ${{ inputs.upload_only }}
+        run: python -m unittest discover -s tests
+      - name: Upload the site over FTPS
+        env:
+          SITE_FTPS_HOST: ${{ secrets.SITE_FTPS_HOST }}
+          SITE_FTPS_USER: ${{ secrets.SITE_FTPS_USER }}
+          SITE_FTPS_PASSWORD: ${{ secrets.SITE_FTPS_PASSWORD }}
+        run: python scripts/upload_site.py
+
+  # Private alerts channel only - see scripts/notify_upload_failed.sh.
+  upload-alert:
+    needs: upload
+    if: ${{ always() && (inputs.upload_alert_test || needs.upload.result == 'failure' || needs.upload.result == 'cancelled') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Slack alert to the private alerts channel
+        env:
+          SLACK_ALERTS_WEBHOOK_URL: ${{ secrets.SLACK_ALERTS_WEBHOOK_URL }}
+          SLACK_ALERT_USER_ID: ${{ secrets.SLACK_ALERT_USER_ID }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: bash scripts/notify_upload_failed.sh ${{ inputs.upload_alert_test && '--test' || '' }}
